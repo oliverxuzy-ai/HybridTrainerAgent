@@ -1,0 +1,20 @@
+{
+  "books": [
+    {
+      "id": "book_001",
+      "title": "[Placeholder: Book title]",
+      "author": "[Placeholder: Author]",
+      "year": 2019,
+      "topics": ["endurance_training", "periodization"],
+      "key_concepts": "[Placeholder: Key concepts covered]"
+    },
+    {
+      "id": "book_002",
+      "title": "[Placeholder: Book title]",
+      "author": "[Placeholder: Author]",
+      "year": 2018,
+      "topics": ["concurrent_training", "strength"],
+      "key_concepts": "[Placeholder: Key concepts covered]"
+    }
+  ]
+}

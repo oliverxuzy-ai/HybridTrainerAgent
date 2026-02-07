@@ -1,0 +1,22 @@
+{
+  "papers": [
+    {
+      "id": "paper_001",
+      "title": "[Placeholder: Paper title]",
+      "authors": "[Placeholder: Authors]",
+      "year": 2020,
+      "journal": "[Placeholder: Journal name]",
+      "topics": ["training_load", "periodization"],
+      "key_findings": "[Placeholder: Key findings summary]"
+    },
+    {
+      "id": "paper_002",
+      "title": "[Placeholder: Paper title]",
+      "authors": "[Placeholder: Authors]",
+      "year": 2021,
+      "journal": "[Placeholder: Journal name]",
+      "topics": ["heart_rate", "recovery"],
+      "key_findings": "[Placeholder: Key findings summary]"
+    }
+  ]
+}

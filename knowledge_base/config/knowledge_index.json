@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "description": "Knowledge base index for training analysis AI",
+  "categories": {
+    "fundamentals": {
+      "description": "Core training science concepts",
+      "documents": [
+        {
+          "file": "fundamentals/training_load.md",
+          "topics": ["training_load", "tss", "ctl", "atl", "fatigue"],
+          "use_cases": ["load_analysis", "fatigue_monitoring", "readiness_assessment"]
+        },
+        {
+          "file": "fundamentals/heart_rate_zones.md",
+          "topics": ["heart_rate", "intensity_zones", "aerobic", "anaerobic"],
+          "use_cases": ["intensity_analysis", "zone_distribution", "session_evaluation"]
+        },
+        {
+          "file": "fundamentals/periodization.md",
+          "topics": ["periodization", "training_cycles", "progression"],
+          "use_cases": ["long_term_planning", "pattern_recognition", "phase_analysis"]
+        },
+        {
+          "file": "fundamentals/recovery_science.md",
+          "topics": ["recovery", "adaptation", "hrv", "sleep"],
+          "use_cases": ["recovery_assessment", "readiness_evaluation", "overtraining_detection"]
+        }
+      ]
+    },
+    "training_methods": {
+      "description": "Specific training methodologies",
+      "documents": [
+        {
+          "file": "training_methods/running/easy_runs.md",
+          "topics": ["easy_runs", "recovery_runs", "aerobic_base"],
+          "use_cases": ["session_classification", "easy_run_evaluation"]
+        },
+        {
+          "file": "training_methods/running/tempo_runs.md",
+          "topics": ["tempo", "threshold", "lactate_threshold"],
+          "use_cases": ["session_classification", "tempo_evaluation"]
+        },
+        {
+          "file": "training_methods/running/intervals.md",
+          "topics": ["intervals", "vo2max", "speed_work"],
+          "use_cases": ["session_classification", "interval_evaluation", "intensity_analysis"]
+        },
+        {
+          "file": "training_methods/running/long_runs.md",
+          "topics": ["long_runs", "lsd", "endurance"],
+          "use_cases": ["session_classification", "long_run_evaluation", "volume_analysis"]
+        },
+        {
+          "file": "training_methods/strength/concurrent_training.md",
+          "topics": ["concurrent_training", "strength", "interference_effect"],
+          "use_cases": ["hybrid_training_analysis", "session_sequencing", "recovery_needs"]
+        }
+      ]
+    },
+    "assessment": {
+      "description": "Methods for evaluating training and athlete status",
+      "documents": [
+        {
+          "file": "assessment/overtraining.md",
+          "topics": ["overtraining", "overreaching", "fatigue"],
+          "use_cases": ["overtraining_detection", "risk_assessment", "warning_signs"]
+        },
+        {
+          "file": "assessment/readiness.md",
+          "topics": ["readiness", "freshness", "training_readiness"],
+          "use_cases": ["daily_readiness", "session_planning", "recovery_status"]
+        },
+        {
+          "file": "assessment/progress_tracking.md",
+          "topics": ["progress", "fitness_trends", "performance_markers"],
+          "use_cases": ["progress_evaluation", "trend_analysis", "effectiveness_assessment"]
+        }
+      ]
+    }
+  },
+  "query_mappings": {
+    "analyze_training_load": ["fundamentals/training_load.md", "assessment/overtraining.md"],
+    "evaluate_session": ["fundamentals/heart_rate_zones.md", "training_methods/running/*.md"],
+    "assess_recovery": ["fundamentals/recovery_science.md", "assessment/readiness.md"],
+    "check_progress": ["assessment/progress_tracking.md", "fundamentals/periodization.md"],
+    "hybrid_training": ["training_methods/strength/concurrent_training.md", "fundamentals/recovery_science.md"]
+  }
+}
